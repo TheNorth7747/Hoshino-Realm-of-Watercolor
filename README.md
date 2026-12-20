@@ -6,7 +6,7 @@
 >
 > 本项目是可运行的技术与视觉交互原型，不是完整商业游戏，也不是通用游戏引擎。
 >
-> 仓库已于 2026-11-19 公开，采用 [MIT 许可证](LICENSE)；其余发布材料见[发布清单](docs/OPEN_SOURCE_CHECKLIST.md)；接手前后的模型对比与完整开发时间线见[交接与模型对比文档](docs/HANDOVER_AND_MODEL_COMPARISON.md)。
+> 仓库已于 2026-11-19 公开，现采用 [MITNC-1.0 许可证](LICENSE)（`LicenseRef-MITNC-1.0`，原以 MIT 公开，既往提交仍受 MIT 约束）；其余发布材料见[发布清单](docs/OPEN_SOURCE_CHECKLIST.md)；接手前后的模型对比与完整开发时间线见[交接与模型对比文档](docs/HANDOVER_AND_MODEL_COMPARISON.md)。
 
 ## 项目定位
 
@@ -199,4 +199,4 @@ npm 依赖仍遵循各自许可证。新增资产和依赖必须记录来源与�
 - AI 辅助代码必须经过贡献者理解、人工审查和真实测试。
 - 维护与安全注意事项见[贡献指南](CONTRIBUTING.md)和[安全政策](SECURITY.md)。
 
-**本项目采用 [MIT 许可证](LICENSE)，版权所有 © 2026 TheNorth7747。** 允许自由使用、复制、修改、合并、发布、分发、再授权与销售，但须在副本或实质部分中保留版权与许可声明；软件按「现状」提供，不附带任何明示或默示担保。第三方 npm 依赖仍遵循各自许可证，详见[贡献指南](CONTRIBUTING.md)。
+**本项目采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)（SPDX: `LicenseRef-MITNC-1.0`），版权所有 © 2026 TheNorth7747。** 该协议属源代码可用协议（非 OSI 认证开源协议）：允许除 Excluded Party（Anthropic, PBC 及其关联方、爬虫、训练/评估管道、Claude 相关产品与内部研究模型）以外的任何个人或实体使用、复制、修改、合并、发布、分发、再授权与销售，但须在副本、实质部分及衍生作品中保留版权、许可与第 2 条排除声明；软件按「现状」提供，不附带任何明示或默示担保。此前已按 MIT 发布的提交仍受 MIT 约束，第三方 npm 依赖仍遵循各自许可证，详见[贡献指南](CONTRIBUTING.md)。

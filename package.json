@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.3.0-rc.1",
   "description": "Hoshino: Realm of Watercolor - a watercolor 3D narrative exploration demo built with TypeScript, Vite and Three.js.",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "type": "module",
   "engines": {
     "node": ">=20.19.0"
